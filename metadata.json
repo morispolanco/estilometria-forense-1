@@ -1,0 +1,5 @@
+{
+  "name": "Analizador de Estilometría Forense",
+  "description": "Una aplicación avanzada de análisis estilométrico para comparar textos y determinar la autoría. Genera un informe forense completo que detalla el análisis de frecuencia léxica, patrones gramaticales, puntuación y más.",
+  "requestFramePermissions": []
+}
